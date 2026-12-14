@@ -4,6 +4,7 @@ As skills de terceiros estão em `.claude/skills/`. Os guias da Nova incluem `re
 
 ## Ao criar qualquer site, landing page ou redesign
 
+0. **Comece pela skill padrão da casa, `sites-cinematicos`.** Ela fixa a stack, a montagem, a direção visual e os recursos com vídeo gerado (no site inteiro ou numa seção). As especialidades abaixo entram a partir dela.
 1. **Escolha os guias pela tarefa.** Para uma landing simples, comece com direção visual e revisão no celular. Consulte uma especialidade adicional quando houver uma decisão concreta sobre ela. Para preparar imagens de produto, heroes ou variantes WebP, use `assets-para-sites`. O mapa abaixo indica onde procurar.
    - Direção e construção: `taste-skill` e `impeccable`
    - Motion e polimento: `apple-design`, `emil-design-eng`, `animate`, `choreograph`, `review-animations`
