@@ -28,12 +28,19 @@ Fichas do que faz cada exemplo funcionar. Só técnica: nenhum código, texto ou
 - **Vídeo gerado:** sim (queda em câmera lenta).
 - **Usar em:** marcas artesanais e premium claras.
 
+### Deepfrost — motionsites (cabana)
+- **O que é:** um tour por dentro da casa: sala, cozinha, quartos, com janelas enormes para o fiorde.
+- **Por que funciona:** cada cômodo é uma parada em tela cheia com um cartão de vidro no canto (nome do cômodo, uma frase, botões "voltar" e "próximo"); a câmera passa de um ambiente ao outro sem corte. Dá a sensação de estar dentro do lugar.
+- **Vídeo gerado:** sim, a travessia entre cômodos.
+- **Usar em:** lojas, clínicas, escritórios e espaços físicos (tour pela loja, pela bancada).
+
 ## Bons, com uso específico
 
 - **Voyarelle — Higgsfield (viagem):** mundo em 3D estilo animação, uma personagem arrumando a mala e a câmera atravessando nuvens até o destino. Para marcas leves.
 - **Kin — motionsites (IA):** pessoa feita de partículas e "hello" em letras de pixel. Para tecnologia.
 - **Aeris — motionsites (imóveis):** foto cinematográfica em tela cheia com título enorme e cartões de vidro (reserva, área). Bom hero sem vídeo.
-- **SmileLab — motionsites (dentista):** conceito visual exagerado (técnicos minúsculos limpando um dente gigante). Bom exemplo de ideia forte.
+- **Ghost Gallery — motionsites (loja de quadros):** corredor de galeria em 3D que a pessoa atravessa; arrastar olha em volta e clicar num quadro abre o produto. Interativo de verdade.
+- **SmileLab — motionsites (dentista) e Moshi:** ideia forte, mas o dono achou infantil. Referência secundária.
 
 ## Fora do padrão (o dono não gostou)
 

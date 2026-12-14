@@ -66,11 +66,12 @@ Estudados em motionsites.ai e na vitrine de sites do Higgsfield (dez/2026). Fich
 1. **Filme contínuo com capítulos (o mais forte).** Um único take de câmera percorre a história do negócio (da horta ao engarrafamento, por exemplo) e o scroll controla o tempo do vídeo. Cada capítulo troca o título grande e um parágrafo curto por cima do vídeo, alternando lado esquerdo e direito, e o menu marca o capítulo atual. Parece documentário de marca.
 2. **Produto que se desmonta em camadas.** O produto se abre numa vista explodida ("cada camada", "cada peça"), segura um instante, e a seção seguinte mostra a linha completa de produtos lado a lado, cada um com rótulo pequeno. Perfeito para eletrônicos, hambúrguer, cosméticos, móveis.
 3. **Produto na frente de uma palavra gigante.** O produto fica no centro, na frente de uma palavra enorme (o sabor, o serviço), com elementos do produto voando em profundidade, alguns desfocados na frente. Abas trocam produto, cor de fundo e palavra de uma vez.
-4. **Ingredientes caindo com título serifado enorme.** Fundo claro e limpo, objetos caindo num recipiente em câmera lenta, título serifado de três linhas, numeração de capítulo grande (01, 02) e um trilho vertical de progresso na lateral.
-5. **Mundo em 3D estilo animação** para marcas leves (viagem, infantil, lazer): uma personagem e um cenário único que a câmera atravessa.
-6. **Pessoa ou objeto feito de partículas** com texto em pixel, para tecnologia e IA.
+4. **Tour por dentro do lugar.** A câmera atravessa os ambientes (sala, cozinha, bancada) e cada parada ganha um cartão de vidro com nome, uma frase e botões de próximo/anterior. Ótimo para loja física.
+5. **Ingredientes caindo com título serifado enorme.** Fundo claro e limpo, objetos caindo num recipiente em câmera lenta, título serifado de três linhas, numeração de capítulo grande (01, 02) e um trilho vertical de progresso na lateral.
+6. **Mundo em 3D estilo animação** para marcas leves (viagem, infantil, lazer): uma personagem e um cenário único que a câmera atravessa.
+7. **Pessoa ou objeto feito de partículas** com texto em pixel, para tecnologia e IA.
 
-Fora do padrão, porque o dono não gostou: configurador de carro com abas técnicas e retrato simples de pessoa segurando produto sem movimento de câmera.
+Favoritos do dono como régua de nível: o da padaria (Crumb), o do hambúrguer (Ember & Bun) e o tour da cabana (Deepfrost). Fora do padrão, porque o dono não gostou: configurador de carro com abas técnicas e retrato simples de pessoa segurando produto sem movimento de câmera. Visual infantil (dentista com bonequinhos) só se o cliente pedir.
 
 O que todos os bons têm em comum:
 
