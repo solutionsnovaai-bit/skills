@@ -46,15 +46,19 @@ Cada site usa **um padrão de hero + 1 ou 2 padrões de apoio**, da [biblioteca 
 
 | Nicho | Hero | Apoio |
 | --- | --- | --- |
-| Assistência técnica, eletrônicos | produto em camadas ou queda em câmera lenta | vitrine em pedestais, carrossel com pin |
+| Assistência técnica, eletrônicos | produto em camadas, queda em câmera lenta ou vitrine com ficha técnica | vitrine em pedestais, carrossel com pin |
 | Loja física premium, clínica, escritório | tour por ambientes | cartões de vidro, CTA com contadores |
 | Negócio com processo (oficina, cozinha, fábrica) | filme contínuo com capítulos | carrossel com pin |
-| Produto com variações (sabores, cores, modelos) | palavra gigante com abas | vitrine em pedestais |
-| Comida, lanche, hambúrguer | ingrediente explodindo, produto em camadas ou queda em câmera lenta | vitrine em pedestais |
+| Produto com variações (sabores, cores, modelos) | palavra gigante com abas ou produto girando com setas | vitrine em pedestais |
+| Comida, lanche, hambúrguer | ingrediente explodindo, cardápio escuro com prato, produto em camadas ou queda em câmera lenta | vitrine em pedestais |
 | Advocacia, consultoria | escultura em retícula ou tríptico de vídeos | revelação por máscara, cartões de vidro |
-| Consórcio, finanças, seguro, cartão | objeto flutuando sobre paisagem ou palavra texturizada | CTA com contadores, carrossel com pin |
-| Imóvel, hotel, turismo | tour por ambientes ou foto com vidro | corredor em 3D (só se a vitrine for o assunto) |
-| Tecnologia e IA | partículas | revelação por máscara |
+| Consórcio, finanças, seguro, cartão | objeto flutuando sobre paisagem, portal de vidro na paisagem ou palavra texturizada | CTA com contadores, carrossel com pin |
+| Imóvel, hotel, turismo | tour por ambientes, paisagem dramática com clima ou foto com vidro | manifesto com números e faixa de fotos, corredor em 3D (só se a vitrine for o assunto) |
+| Tecnologia e IA | partículas ou vidro facetado | revelação por máscara |
+| Carro, moto, aluguel de veículo | produto no escuro com título partido ou vitrine com ficha técnica | carrossel com pin, CTA com contadores |
+| Joias, moda, ótica, estética | foto editorial com cartão de produto ou produto girando com setas | vitrine em pedestais, cartões de vidro |
+| Doces, chocolate, cosméticos, perfume | produto girando com setas ou ingrediente explodindo | palavra gigante com abas |
+| Agência, portfólio, evento | esfera de fotos ou corredor em 3D | revelação por máscara |
 
 Regras:
 - Em lote de sites do mesmo nicho, **nenhum hero se repete** entre dois sites seguidos; mude o padrão, a paleta e a tipografia.
