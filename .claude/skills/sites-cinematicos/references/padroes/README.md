@@ -10,6 +10,11 @@ Cada arquivo é um padrão completo: de onde veio, direção visual, direção d
 | Hero | Queda em câmera lenta | `hero-queda-em-camera-lenta.md` | Sim |
 | Hero | Palavra gigante com abas | `hero-palavra-gigante-com-abas.md` | Opcional |
 | Hero | Foto cinematográfica com vidro | `hero-foto-com-vidro.md` | Não |
+| Hero | Ingrediente explodindo no ar | `hero-ingrediente-explodindo.md` | Sim |
+| Hero | Objeto flutuando sobre paisagem | `hero-objeto-em-paisagem.md` | Sim |
+| Hero | Palavra gigante texturizada | `hero-palavra-texturizada.md` | Não |
+| Hero | Tríptico de vídeos | `hero-triptico-de-video.md` | Sim |
+| Hero | Escultura em retícula | `hero-busto-pontilhado.md` | Não |
 | Revelação | Máscara de título e texto por palavra | `revelacao-mascara-e-palavras.md` | Não |
 | Revelação | Carrossel horizontal com pin | `revelacao-carrossel-com-pin.md` | Não |
 | Cards | Cartões de vidro | `cards-vidro.md` | Não |

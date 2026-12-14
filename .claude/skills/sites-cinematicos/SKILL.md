@@ -50,7 +50,9 @@ Cada site usa **um padrão de hero + 1 ou 2 padrões de apoio**, da [biblioteca 
 | Loja física premium, clínica, escritório | tour por ambientes | cartões de vidro, CTA com contadores |
 | Negócio com processo (oficina, cozinha, fábrica) | filme contínuo com capítulos | carrossel com pin |
 | Produto com variações (sabores, cores, modelos) | palavra gigante com abas | vitrine em pedestais |
-| Comida e artesanal | queda em câmera lenta ou produto em camadas | vitrine em pedestais |
+| Comida, lanche, hambúrguer | ingrediente explodindo, produto em camadas ou queda em câmera lenta | vitrine em pedestais |
+| Advocacia, consultoria | escultura em retícula ou tríptico de vídeos | revelação por máscara, cartões de vidro |
+| Consórcio, finanças, seguro, cartão | objeto flutuando sobre paisagem ou palavra texturizada | CTA com contadores, carrossel com pin |
 | Imóvel, hotel, turismo | tour por ambientes ou foto com vidro | corredor em 3D (só se a vitrine for o assunto) |
 | Tecnologia e IA | partículas | revelação por máscara |
 
