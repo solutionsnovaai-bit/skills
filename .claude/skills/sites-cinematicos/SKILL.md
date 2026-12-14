@@ -12,12 +12,52 @@ O objetivo é o site que a pessoa vê no Instagram e pensa "como fizeram isso?".
 ## 1. Antes de abrir o editor
 
 1. **Dados reais primeiro.** Nome, endereço, horário, telefone, WhatsApp, nota e número de avaliações do Google, serviços e fotos vêm do Google Maps, do Instagram e do site atual do cliente. Nunca invente avaliação, preço, serviço ou número. O que faltar vira uma lista no fim da entrega.
-2. **Identidade do cliente.** Paleta e tipografia saem do logo e das fotos da marca, montadas e testadas no Coolors. Nenhuma referência dita cor.
+2. **Paleta (passo fixo, sempre antes do código).** Veja a seção 1.1.
 3. **Escolha o conceito visual** (seção 3) em uma frase, ligado ao que o negócio faz. Exemplo: "o celular se abre em camadas como no conserto" para uma assistência técnica.
 4. **Decida o alcance do recurso cinematográfico:**
    - **Site inteiro:** o filme acompanha a página toda (capítulos por cima do vídeo).
    - **Uma seção:** o hero ou uma seção de destaque com vídeo no scroll, e o resto do site com motion em código.
    - **Sem vídeo:** só motion em código (seção 5). Continua sendo padrão premium.
+
+## 1.1 Paleta de cores (todo site)
+
+A paleta parte sempre da marca do cliente: cores do logo, da fachada, do uniforme e das fotos. Referência favorita da casa: **coolors.co**.
+
+1. Tire 2 ou 3 cores do logo e das fotos (o extrator de cor por imagem do Coolors faz isso no navegador).
+2. Monte cinco papéis:
+
+| Papel | Uso | Regra |
+| --- | --- | --- |
+| Fundo | fundo principal da página | escuro com temperatura ou claro quente, nunca preto ou branco puros no site todo |
+| Superfície | cartões, faixas, seções alternadas | 4 a 8% mais claro ou mais escuro que o fundo |
+| Texto | corpo e títulos | contraste AA com o fundo e com a superfície (4,5:1 no corpo, 3:1 em título grande) |
+| Acento | botões, palavra de destaque, links | a cor mais forte da marca, em pouca área |
+| Acento 2 | detalhes, ícones, estados | apoio do acento, nunca competindo com ele |
+
+3. Confira o contraste no verificador de contraste do Coolors (ou em qualquer verificador WCAG) e ajuste a luminosidade, não a cor.
+4. Registre a paleta em `tailwind` como variáveis CSS (`--bg`, `--surface`, `--text`, `--accent`, `--accent-2`) e use só essas no código.
+5. Salve o link da paleta do Coolors (formato `coolors.co/<hex>-<hex>-…`) no README do projeto.
+
+O Coolors não tem uma API pública oficial e gratuita documentada; use o site no navegador, sem login. Para gerar variações por código, calcule tons a partir do acento (mais claro e mais escuro em HSL) dentro do próprio projeto.
+
+## 1.2 Como escolher os padrões (decida sozinho)
+
+Cada site usa **um padrão de hero + 1 ou 2 padrões de apoio**, da [biblioteca de padrões](references/padroes/README.md). Mais que três tira a identidade; menos que dois fica comum.
+
+| Nicho | Hero | Apoio |
+| --- | --- | --- |
+| Assistência técnica, eletrônicos | produto em camadas ou queda em câmera lenta | vitrine em pedestais, carrossel com pin |
+| Loja física premium, clínica, escritório | tour por ambientes | cartões de vidro, CTA com contadores |
+| Negócio com processo (oficina, cozinha, fábrica) | filme contínuo com capítulos | carrossel com pin |
+| Produto com variações (sabores, cores, modelos) | palavra gigante com abas | vitrine em pedestais |
+| Comida e artesanal | queda em câmera lenta ou produto em camadas | vitrine em pedestais |
+| Imóvel, hotel, turismo | tour por ambientes ou foto com vidro | corredor em 3D (só se a vitrine for o assunto) |
+| Tecnologia e IA | partículas | revelação por máscara |
+
+Regras:
+- Em lote de sites do mesmo nicho, **nenhum hero se repete** entre dois sites seguidos; mude o padrão, a paleta e a tipografia.
+- Balão de WhatsApp, revelação por palavra e cartões de vidro entram em todo site de negócio local e não contam no limite.
+- Sem verba para vídeo: foto com vidro no hero e motion em código no resto.
 
 ## 2. Stack fixa (não escolher outra)
 
@@ -61,7 +101,7 @@ public/
 
 ## 3. Os padrões que mais impressionam (em ordem de impacto)
 
-Estudados em motionsites.ai e na vitrine de sites do Higgsfield (dez/2026). Ficha completa em [references/galeria.md](references/galeria.md). Use a técnica, nunca o código, o texto ou a imagem deles.
+Estudados em motionsites.ai e na vitrine de sites do Higgsfield (dez/2026). Ficha de cada exemplo em [references/galeria.md](references/galeria.md); receita completa de cada padrão (direção visual, design e código) em [references/padroes/](references/padroes/README.md). Use a técnica, nunca o código, o texto ou a imagem deles.
 
 1. **Filme contínuo com capítulos (o mais forte).** Um único take de câmera percorre a história do negócio (da horta ao engarrafamento, por exemplo) e o scroll controla o tempo do vídeo. Cada capítulo troca o título grande e um parágrafo curto por cima do vídeo, alternando lado esquerdo e direito, e o menu marca o capítulo atual. Parece documentário de marca.
 2. **Produto que se desmonta em camadas.** O produto se abre numa vista explodida ("cada camada", "cada peça"), segura um instante, e a seção seguinte mostra a linha completa de produtos lado a lado, cada um com rótulo pequeno. Perfeito para eletrônicos, hambúrguer, cosméticos, móveis.
